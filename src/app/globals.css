@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Class-based dark mode so the toggle button controls it (Tailwind v4). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  /* System font stack keeps the demo dependency-free and fast.
+     Swap in a web font (e.g. Cairo via next/font) if desired. */
+  font-family:
+    "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
