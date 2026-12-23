@@ -31,7 +31,7 @@ export function RevenueChart({ data }: { data: MonthPoint[] }) {
         className="w-full"
         role="img"
         aria-label={`رسم بياني لإيرادات الأشهر، أعلاها ${formatSAR(max)}`}
-        dir="ltr"
+        style={{ direction: "ltr" }}
       >
         {[0.25, 0.5, 0.75, 1].map((fraction) => (
           <line
